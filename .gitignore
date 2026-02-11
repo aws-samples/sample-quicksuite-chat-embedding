@@ -1,0 +1,28 @@
+# CDK
+webapp/cdk.out/
+webapp/node_modules/
+webapp/cdk-outputs.json
+webapp/*.js
+webapp/*.d.ts
+webapp/bin/*.js
+webapp/bin/*.d.ts
+webapp/lib/*.js
+webapp/lib/*.d.ts
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Reports
+*.txt
+CDK-NAG-*.md
+
+# Generated files
+frontend/config.js
+
+# OS
+.DS_Store

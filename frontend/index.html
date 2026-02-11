@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickChat Portal</title>
+    <script src="https://unpkg.com/amazon-quicksight-embedding-sdk@2.11.1/dist/quicksight-embedding-js-sdk.min.js" 
+            integrity="sha384-eQsFBnC/L26JRTnRti3LK6ncYqRrm+yrFN2V4vcTLCTIpFUK3LW7/+tsufUHPqBD"
+            crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header" id="header">
+        <h1 id="portal-title">QuickChat Portal</h1>
+        <div class="header-controls">
+            <label for="region-select" class="region-label">Region:</label>
+            <select id="region-select" class="region-select">
+                <option value="us-east-1" selected>US East (N. Virginia)</option>
+                <option value="us-west-2">US West (Oregon)</option>
+                <option value="ap-southeast-2">Asia Pacific (Sydney)</option>
+                <option value="eu-west-1">Europe (Ireland)</option>
+            </select>
+            <button class="logout-btn" id="logout-btn" style="display: none;">Logout</button>
+        </div>
+    </div>
+    <div class="chat-container" id="chat-container">
+        <div id="quicksight-embed"></div>
+    </div>
+    
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
