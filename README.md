@@ -61,7 +61,7 @@ This sample demonstrates how to embed Amazon Quick Suite Chat agents into enterp
 - Python 3.9+ with pip and venv (Python 3.12 recommended)
 
 **AWS Requirements:**
-- Amazon Quick Suite enterprise subscription
+- Amazon Quick Suite subscription with authentication method Password-based or Single-Sign On
 - IAM permissions for CDK deployment
 
 **Before You Start:**
